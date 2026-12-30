@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Model and processing outputs
+outputs/
+models/
+.cache/
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.wav
+*.mp3
+*.m4a
+
+# Private/restricted datasets and transcripts
+private_data/
+raw_videos/
+restricted_transcripts/

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "file_name": "example_video.mp4",
+    "source_title": "Example educational video title",
+    "source_institution_or_creator": "Institution or creator name",
+    "source_url": "https://example.org/video"
+  },
+  "transcription": {
+    "method": "Faster-Whisper automatic speech recognition",
+    "task": "transcribe",
+    "model": "medium",
+    "device": "cuda",
+    "compute_type": "float16",
+    "requested_language": "auto-detect",
+    "detected_language": "en",
+    "language_probability": 0.98,
+    "beam_size": 5,
+    "vad_filter": true,
+    "segment_count": 125,
+    "processed_at_utc": "YYYY-MM-DDTHH:MM:SS+00:00"
+  },
+  "quality_control": {
+    "transcript_review_status": "pending",
+    "medical_content_verified": false,
+    "reviewer": "",
+    "review_date": "",
+    "notes": "Illustrative metadata only; not a real video record."
+  },
+  "outputs": {
+    "transcript_txt": "example_video.txt",
+    "subtitles_srt": "example_video.srt"
+  }
+}
